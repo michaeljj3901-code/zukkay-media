@@ -11,21 +11,21 @@ On screen from frame 1: hook + price + LINK IN BIO (price/link stay on for the w
 Tone: curious, a little mythic · Engine: ffmpeg + 5 real listing photos (local, $0)
 
 ## On-screen script
-0-1.4s: real lit green crystal (glow in the first second), hook THIS CRYSTAL JUST WOKE UP. / 1.4-1.9s: real white photo darkened, asleep... / 1.9-3.8s: brightness ramp up, ...awake. / 3.8-5.8s: six strobe cuts with white flashes, green and white finishes alternating / 5.8-7.8s: real green close pan, rune glyphs on the sides. 3D-printed, made to order. / 7.8-11.0s: real white photo, Green or frosted white? Which one wakes up on your desk? Price + LINK IN BIO 0-11s.
+0-1.4s: real lit green crystal (glow in the first second), hook THIS CRYSTAL LIGHTS UP YOUR DESK. / 1.4-3.8s: real lit frosted white photo, frosted white glows too. (revised Nov 28 12:47 PM ET: dark 'asleep' beat removed, lamp lit from frame 1) / 3.8-5.8s: six strobe cuts with white flashes, green and white finishes alternating / 5.8-7.8s: real green close pan, rune glyphs on the sides. 3D-printed, made to order. / 7.8-11.0s: real white photo, Green or frosted white? Which one lights up your desk? Price + LINK IN BIO 0-11s.
 
 ## Hook variants (curiosity/specificity/emotion, 0-3 each)
 | # | Hook | Pattern | C | S | E | Total |
 |---|---|---|---|---|---|---|
-| 1 | This crystal just woke up. | chosen | 2 | 2 | 3 | 7 (chosen) |
+| 1 | This crystal lights up your desk. | chosen | 2 | 2 | 3 | 7 (chosen) |
 | 2 | Lights off. Then this. | Reveal | 2 | 1 | 2 | 5 |
 | 3 | Green or frosted white? | Choice | 1 | 2 | 2 | 5 |
 | 4 | The desk lamp that looks like loot. | Gamer gift | 2 | 2 | 2 | 6 |
 
 ## Instagram (Reel), 5 tags
 ```
-This crystal just woke up. $31.99, free US shipping, link in bio.
+This crystal lights up your desk. $31.99, free US shipping, link in bio.
 
-Lights off, then the crystal wakes up. A 3D-printed crystal-shaped LED lamp with rune glyphs on the sides and a round base. Shown in two finishes: smooth frosted white that glows white and lavender, and green with a faceted crystal texture on a teal base.
+Lit from the first frame. A 3D-printed crystal-shaped LED lamp with rune glyphs on the sides and a round base. Shown in two finishes: smooth frosted white that glows white and lavender, and green with a faceted crystal texture on a teal base.
 
 Green or frosted white? Which one would you pick?
 
@@ -34,7 +34,7 @@ Rune Crystal LED Lamp, $31.99 with free US shipping. Printed to order, ships in 
 
 ## TikTok, 5 tags
 ```
-This crystal just woke up. $31.99, free US shipping, link in bio.
+This crystal lights up your desk. $31.99, free US shipping, link in bio.
 
 Green or frosted white? Which one would you pick?
 
@@ -43,9 +43,9 @@ Rune Crystal LED Lamp, $31.99 with free US shipping. Printed to order, ships in 
 
 ## Facebook (FB on every post), 5 tags
 ```
-This crystal just woke up. $31.99, free US shipping, link in bio.
+This crystal lights up your desk. $31.99, free US shipping, link in bio.
 
-Lights off, then the crystal wakes up. A 3D-printed crystal-shaped LED lamp with rune glyphs on the sides and a round base. Shown in two finishes: smooth frosted white that glows white and lavender, and green with a faceted crystal texture on a teal base.
+Lit from the first frame. A 3D-printed crystal-shaped LED lamp with rune glyphs on the sides and a round base. Shown in two finishes: smooth frosted white that glows white and lavender, and green with a faceted crystal texture on a teal base.
 
 Green or frosted white? Which one would you pick?
 
@@ -63,7 +63,7 @@ None needed.
 NO. Real listing photos only, no AI people or scenes. AI-content label not required.
 
 ## Accuracy notes
-All frames are Michael's real listing photos from the live page (photo-green_2, photo-green_3, photo-white_1/2/3). The studio-hero images (AI-edited backgrounds) were not used. The asleep-to-awake effect is a brightness ramp on a real lit photo (an edit, not a separate unlit capture); strobe flashes are an editing effect. Two finishes are as described on the live page. The page does not list a finish picker, so the caption asks which one they would pick rather than promising a checkout option.
+All frames are Michael's real listing photos from the live page (photo-green_2, photo-green_3, photo-white_1/2/3). The studio-hero images (AI-edited backgrounds) were not used. The dark 'asleep' beat was removed in the Nov 28 fix; every frame is a real lit photo (min frame luma ~107/255).
 
 ## AI-tells and house-rule check (automated + read-through)
 IG: clean · FB: clean · TT: clean
