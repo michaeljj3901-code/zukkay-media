@@ -1,6 +1,6 @@
 # Caption doc: row235_tape-holder_three-sizes
 Row 235 · Medical Tape Holder - 3-Size Set · format unboxing-style reveal (no box in the footage, so the cut opens on the clip action and the three sizes) · tone practical
-Video: PENDING_HOST
+Video: https://cdn.jsdelivr.net/gh/michaeljj3901-code/zukkay-media@5934fedf6907fefaacba18c1beaf0d717fd50ccf/videos/row235_tape-holder_three-sizes.mp4
 Price: $12.99 + $4.99 shipping (live zukkay.com JSON-LD, Wed Dec 9, 2026; https://zukkay.com/p/medical-tape-holder-3-pack)
 Hook: Clip it on. Three sizes, one reel.
 Engine: ffmpeg ($0), real product footage (hands clip the ring) plus real listing photos of the 3-size set

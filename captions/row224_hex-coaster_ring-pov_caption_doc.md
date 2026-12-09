@@ -1,6 +1,6 @@
 # Caption doc: row224_hex-coaster_ring-pov
 Row 224 · Round Hex Drip-Catch Coaster · format before_after (POV problem-first) · tone relatable
-Video: PENDING_HOST
+Video: https://cdn.jsdelivr.net/gh/michaeljj3901-code/zukkay-media@5934fedf6907fefaacba18c1beaf0d717fd50ccf/videos/row224_hex-coaster_ring-pov.mp4
 Price: $12.99 + $4.99 shipping (live zukkay.com JSON-LD, Wed Dec 9, 2026; https://zukkay.com/p/hex-ball-drip-catch-coaster)
 Hook: POV: your glass leaves a ring on every table.
 Engine: ffmpeg ($0), real product footage (glass set onto the coaster) plus real listing photos

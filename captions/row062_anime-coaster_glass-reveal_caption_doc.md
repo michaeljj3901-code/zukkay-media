@@ -1,6 +1,6 @@
 # Caption doc: row062_anime-coaster_glass-reveal
 Row 62 · Anime Warrior Art Coaster · format in_use · tone satisfying
-Video: PENDING_HOST
+Video: https://cdn.jsdelivr.net/gh/michaeljj3901-code/zukkay-media@5934fedf6907fefaacba18c1beaf0d717fd50ccf/videos/row062_anime-coaster_glass-reveal.mp4
 Price: $14.99 + $4.99 shipping (live zukkay.com JSON-LD, Wed Dec 9, 2026; https://zukkay.com/p/anime-warrior-art-coaster)
 Hook: A coaster people actually look at.
 Engine: ffmpeg ($0), real product footage (glass lowers onto the art) plus real listing photos
